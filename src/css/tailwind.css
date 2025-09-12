@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+
+
+:root {
+  --color-color-background: #171717;
+  --font-family-dm-sans: 'DM Sans', sans-serif;
+}
+
+@layer utilities {
+  .bg-color-background {
+    background-color: var(--color-color-background);
+  }
+  .font-dm-sans {
+    font-family: var(--font-family-dm-sans);
+  }
+
+}
+
+
