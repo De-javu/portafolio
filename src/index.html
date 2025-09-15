@@ -10,9 +10,54 @@
     <title>Document</title>
 </head>
 <body class="font-dm-sans bg-color-background text-white">
-    <h1 class="bg-red-200">hola babyyyy </h1>
  
     <div class="w-[90%] mx-auto overflow-hidden max-w-screen-xl">
+
+        <header>
+            <nav class="flex h-20  items-center justify-between">
+                <a href="./" class=" w-1/2 max-w-[200px]">
+                    <img src="./assets/logo.png" class="block w-full h-auto" alt="Logo">
+                </a>
+                <input type="checkbox" id="menu" class="peer hidden">
+                
+                <label for="menu"
+                 class="w-10 h-10 bg-open-menu bg-cover bg-center bg-green-500
+                        rounded-lg cursor-pointer peer-checked:bg-close-menu
+                        transition-all duration-300 ease-in-out z-40 md:hidden">
+                </label>
+                <ul class="fixed inset-0 bg-black px-[%5] grid gap-6 auto-rows-max
+                           content-center justify-items-center clip-circle-0 
+                           peer-checked:clip-circle-full transition-[clip-path] duration-700
+                           md:clip-circle-full md:relative md:grid-flow-col md:p-0 md:bg-transparent ">
+                    <li><a href="#">About ME</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact Me</a></li>
+                </ul>
+            </nav>
+
+            <section class="pt-10 pb-16
+                      md:flex md:justify-between md:items-center" >
+                <figure class="md:order-1">
+                    <img src="./assets/imagen.jpeg" alt="Andres" class="w-[90%] aspect-square object-cover rounded-full max-w-sm mx-auto">
+                </figure>
+                <article class="text-center mt-10 space-y-4
+                md:w-1/2 md:text-left">
+                    <h1 class="text-4xl">Hoal soy Andres Pardo</h1>
+                    <p class=" text-gray-500 text-xl mt-3 mb-6">
+                        Backend Developer
+                    </p>
+
+                    <div class=" grid grid-cols-[repeat(auto-fit,minmax(170px,1fr))] 
+                    auto-rows-=[60px] gap-8 max-w-lg mx-auto
+                    md:mx-0">
+                        <a href="" class="bg-green-700 flex items-center justify-center p-4 ">
+                            Downloand</a>
+                        <a href="" class="flex items-center justify-center border-white border p-4">leern More</a>
+                    </div>
+                </article>
+
+            </section>
+        </header>
 
     </div>
     

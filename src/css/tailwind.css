@@ -1,12 +1,18 @@
 @import "tailwindcss";
 
 
-
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
 
 :root {
   --color-color-background: #171717;
   --font-family-dm-sans: 'DM Sans', sans-serif;
 }
+
+
 
 @layer utilities {
   .bg-color-background {
@@ -16,6 +22,33 @@
     font-family: var(--font-family-dm-sans);
   }
 
-}
+  .bg-open-menu {
+    background-image: url('../assets/menu.svg');
+  }
+  .bg-close-menu {
+    background-image: url('../assets/close.svg');
+  }
+  .peer:checked ~ .peer-checked\:bg-close-menu {
+    background-image: url('../assets/close.svg');
+  }
+
+  .clip-circle-0 {
+    clip-path: circle(0% at top right);
+  }
+  .clip-circle-full {
+    clip-path: circle(150% at top right);
+  }
+  @media (min-width: 768px) {
+    .md\:clip-circle-full {
+      clip-path: circle(150% at top right);
+    }
+  }
+  .peer:checked ~ .peer-checked\:clip-circle-full {
+  clip-path: circle(150% at top right);
+  }
+}    
+
+
+
 
 
